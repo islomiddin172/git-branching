@@ -1,5 +1,9 @@
+def greet(name: str) -> str:
+    return f"Привет, {name}!"
+
+
 def main():
-    print("Привет, мир!")
+    print(greet("мир"))
 
 
 if __name__ == "__main__":
